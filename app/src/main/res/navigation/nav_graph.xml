@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.kelompok5.SIMAS.ui.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/wawasanFragment"
+        android:name="com.kelompok5.SIMAS.ui.WawasanFragment"
+        android:label="Wawasan" />
+
+    <fragment
+        android:id="@+id/budgetFragment"
+        android:name="com.kelompok5.SIMAS.ui.BudgetFragment"
+        android:label="Budget" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.kelompok5.SIMAS.ui.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/transaksiFragment"
+        android:name="com.kelompok5.SIMAS.ui.TransaksiFragment"
+        android:label="Transaksi" />
+
+    <fragment
+        android:id="@+id/addTransaksiFragment"
+        android:name="com.kelompok5.SIMAS.ui.AddTransaksiFragment"
+        android:label="Tambah Transaksi" />
+
+    <fragment
+        android:id="@+id/pilihKategoriFragment"
+        android:name="com.kelompok5.SIMAS.ui.PilihKategoriFragment"
+        android:label="Pilih Kategori" />
+
+</navigation>
